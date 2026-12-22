@@ -4,7 +4,7 @@ An [Agent Skill](https://agentskills.io) that helps AI agents write natural, mod
 
 Agents tend to go wrong in two ways. They copy English sentence structure into Arabic, or, when told to avoid that, they reach for words nobody uses today. This skill checks for both.
 
-[بالعربية](#بالعربية)
+Arabic: [بالعربية](#بالعربية)
 
 ## Install
 
@@ -20,9 +20,9 @@ The same English app messages, translated by Claude Sonnet during development:
 
 | Without the skill | With saliqa |
 | --- | --- |
-| تم استلام طلب السحب وهو الآن قيد المراجعة. | استلمنا طلب السحب، ونراجعه الآن. |
-| يمكنك السحب فقط إلى حسابات مسجلة باسمك. | لا يمكنك السحب إلا إلى حسابات مسجلة باسمك. |
-| لم ينجح التحقق من هويتك لأن بعض المستندات لم تكن واضحة. | تعذّر التحقق من هويتك لأن بعض المستندات غير واضحة. |
+| تم استلام طلب السحب وهو الآن قيد المراجعة | استلمنا طلب السحب، ونراجعه الآن |
+| يمكنك السحب فقط إلى حسابات مسجلة باسمك | لا يمكنك السحب إلا إلى حسابات مسجلة باسمك |
+| لم ينجح التحقق من هويتك لأن بعض المستندات لم تكن واضحة | تعذّر التحقق من هويتك لأن بعض المستندات غير واضحة |
 
 And the two mistakes it steers between:
 
@@ -36,7 +36,7 @@ Your agent should pick it up whenever it writes, translates or reviews Arabic. I
 
 - "Translate these app strings into Arabic."
 - "Make this email sound natural: ..."
-- "راجع هذا المقال وأصلح ما يبدو مترجمًا."
+- "راجع هذا المقال وأصلح ما يبدو مترجمًا"
 
 ## What it covers
 
